@@ -59,6 +59,15 @@ title: "About"
   <div class="timeline">
     <article class="timeline-card">
       <div class="timeline-top">
+        <span class="timeline-date">2026 - Present</span>
+        <img class="timeline-brand" src="{{ '/assets/images/amat.png' | relative_url }}" alt="Applied Materials logo" width="446" height="448" loading="lazy">
+      </div>
+      <h3>Applied Materials · Application Engineer (AI/ML)</h3>
+      <p><strong>Full-time</strong> · Developing digital tools and data-driven solutions for the AIx platform.</p>
+    </article>
+
+    <article class="timeline-card">
+      <div class="timeline-top">
         <span class="timeline-date">2024 - 2026</span>
         <img class="timeline-brand" src="{{ '/assets/images/ncstate-removebg-preview.png' | relative_url }}" alt="North Carolina State University logo">
       </div>
