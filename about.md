@@ -46,17 +46,17 @@ title: "About"
   <span class="section-label">Timeline</span>
   <h2>Education and work experience</h2>
 
-  <article class="timeline-card timeline-card--founder">
-    <div class="timeline-top">
-      <span class="timeline-date">2026 - Present</span>
-      <img class="timeline-brand timeline-brand--notipala" src="{{ '/assets/images/Notipala-transparent.png' | relative_url }}" alt="Notipala logo" width="1254" height="1254" loading="lazy">
-    </div>
-    <h3>Notipala · Founder</h3>
-    <p>Built and deployed Notipala, an AI memory and research assistant combining hybrid retrieval, knowledge graphs, and tool execution. Designed its AI/backend architecture, memory pipelines, authentication, and cloud deployment using FastAPI, React, GCP, and Cloudflare.</p>
-    <a class="founder-product" href="https://notipala.com">notipala.com</a>
-  </article>
-
   <div class="timeline">
+    <article class="timeline-card timeline-card--founder">
+      <div class="timeline-top">
+        <span class="timeline-date">2026 - Present</span>
+        <img class="timeline-brand timeline-brand--notipala" src="{{ '/assets/images/Notipala-transparent.png' | relative_url }}" alt="Notipala logo" width="1254" height="1254" loading="lazy">
+      </div>
+      <h3>Notipala · Founder</h3>
+      <p>Built and deployed Notipala, an AI memory and research assistant combining hybrid retrieval, knowledge graphs, and tool execution. Designed its AI/backend architecture, memory pipelines, authentication, and cloud deployment using FastAPI, React, GCP, and Cloudflare.</p>
+      <a class="founder-product" href="https://notipala.com">notipala.com</a>
+    </article>
+
     <article class="timeline-card">
       <div class="timeline-top">
         <span class="timeline-date">2026 - Present</span>

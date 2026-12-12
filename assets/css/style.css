@@ -174,7 +174,6 @@ html[data-theme='dark'] .theme-toggle__icon::after { inset: 0 50% 0 0; }
 .timeline-brand { width: 62px; height: 52px; object-fit: contain; padding: 5px; background: #fcf9f2; }
 .timeline-card h3 { max-width: 30ch; font-size: 23px; margin-bottom: 16px; }
 .timeline-card p { font-size: 16px; line-height: 1.85; }
-.timeline-card--founder { border: var(--rule) solid var(--line); border-bottom: 0; }
 .timeline-card--founder p { max-width: 85ch; margin-bottom: 12px; }
 .timeline-brand--notipala { width: 80px; height: 80px; padding: 0; background: transparent; }
 .founder-product { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
