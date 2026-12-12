@@ -48,7 +48,7 @@ title: "About"
 
   <article class="timeline-card timeline-card--founder">
     <div class="timeline-top">
-      <span class="timeline-date">2026 - Now</span>
+      <span class="timeline-date">2026 - Present</span>
       <img class="timeline-brand timeline-brand--notipala" src="{{ '/assets/images/Notipala-transparent.png' | relative_url }}" alt="Notipala logo" width="1254" height="1254" loading="lazy">
     </div>
     <h3>Notipala · Founder</h3>
