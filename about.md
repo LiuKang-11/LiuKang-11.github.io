@@ -60,7 +60,7 @@ title: "About"
     <article class="timeline-card">
       <div class="timeline-top">
         <span class="timeline-date">2026 - Present</span>
-        <img class="timeline-brand" src="{{ '/assets/images/amat.png' | relative_url }}" alt="Applied Materials logo" width="446" height="448" loading="lazy">
+        <img class="timeline-brand timeline-brand--amat" src="{{ '/assets/images/amat.png' | relative_url }}" alt="Applied Materials logo" width="1254" height="1254" loading="lazy">
       </div>
       <h3>Applied Materials · Application Engineer (AI/ML)</h3>
       <p><strong>Full-time</strong> · Developing digital tools and data-driven solutions for the AIx platform.</p>

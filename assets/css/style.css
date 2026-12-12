@@ -172,6 +172,7 @@ html[data-theme='dark'] .theme-toggle__icon::after { inset: 0 50% 0 0; }
 .timeline-top { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
 .timeline-date { font-weight: 700; font-size: 14px; }
 .timeline-brand { width: 62px; height: 52px; object-fit: contain; padding: 5px; background: #fcf9f2; }
+.timeline-brand--amat { background: transparent; }
 .timeline-card h3 { max-width: 30ch; font-size: 23px; margin-bottom: 16px; }
 .timeline-card p { font-size: 16px; line-height: 1.85; }
 .timeline-card--founder p { max-width: 85ch; margin-bottom: 12px; }
